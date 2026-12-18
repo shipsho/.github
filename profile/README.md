@@ -13,8 +13,8 @@ The dashboard is hosted at app.shipsho.io. On each server you run one command, a
 
 Works on Ubuntu 22.04+, Debian 12+, Rocky Linux, AlmaLinux, RHEL, CentOS Stream 9+ and Fedora 41+ (x86-64 or ARM), with 1 GB of memory or more.
 
-## Is Shipsho open source?
+## Can I leave?
 
-No. Shipsho is a commercial product with a free plan, and its source code isn't public. Any project can be exported to Docker Compose and run without Shipsho. Businesses that must run everything themselves can [ask about a self-hosted license](mailto:sales@shipsho.com).
+Yes. Your apps already run on your own servers, and any project can be exported to Docker Compose and run without Shipsho. Businesses that must run everything themselves can [ask about a self-hosted license](mailto:sales@shipsho.com).
 
 Questions: [hello@shipsho.com](mailto:hello@shipsho.com)
