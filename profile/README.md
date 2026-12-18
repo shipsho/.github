@@ -4,7 +4,7 @@
 
 - Website: [shipsho.com](https://shipsho.com)
 - Docs: [shipsho.com/docs](https://shipsho.com/docs/)
-- Pricing: [shipsho.com/pricing](https://shipsho.com/pricing/): free for one server and 3 services; Pro $5 a month for 3 servers, plus $1 for each extra server; Agency $79 for agencies
+- Pricing: [shipsho.com/pricing](https://shipsho.com/pricing/): free for one server and 3 services; Pro $5 a month (or $50 a year) for 3 servers and 3 members, plus $1 per extra server and $3 per extra member; Agency $79 for agencies
 - Compare: [Coolify](https://shipsho.com/compare/coolify/) · [Dokploy](https://shipsho.com/compare/dokploy/) · [Kamal](https://shipsho.com/compare/kamal/) · [Heroku](https://shipsho.com/compare/heroku/) · [Render](https://shipsho.com/compare/render/)
 
 ## How it works
